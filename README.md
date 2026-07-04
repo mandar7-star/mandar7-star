@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Mandar Borhade 👋</h1>
+<h1 align="center">Hi, I'm Mandar Borhade 👋</h1>
 
 <h3 align="center">AIML Engineer | Building Intelligent AI Applications</h3>
 
