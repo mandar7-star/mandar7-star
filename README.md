@@ -65,7 +65,6 @@ I'm a **passionate AIML Engineer** with a strong foundation in building AI appli
   </tr>
 </table>
 
-> 📌 *Update the links above with your exact repository URLs if the names differ.*
 
 ---
 
