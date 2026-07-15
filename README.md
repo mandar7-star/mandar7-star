@@ -63,6 +63,14 @@ I'm a **passionate AIML Engineer** with a strong foundation in building AI appli
       <a href="https://github.com/mandar7-star/AI-HR-Recruitment-Assistant">🔗 View Repository</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%">
+      <h4>🔍 AI Code Review Assistant</h4>
+      <p>An AI-powered assistant that automatically reviews code, flags issues, and suggests improvements using LLMs.</p>
+      <a href="https://github.com/mandar7-star/AI-Code-Review-Assistant">🔗 View Repository</a>
+    </td>
+    <td width="50%"></td>
+  </tr>
 </table>
 
 
